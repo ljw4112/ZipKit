@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationIcon>ZipKit.ico</ApplicationIcon>
+    <AssemblyTitle>집킷 (ZipKit)</AssemblyTitle>
+    <Product>집킷 (ZipKit)</Product>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="engine\**\*;Remove-ZipKit-Integration.bat"
+          CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

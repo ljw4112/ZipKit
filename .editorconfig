@@ -1,0 +1,3 @@
+[ZipKit.cs]
+# ShellFileInfo and STGMEDIUM require runtime marshalling.
+dotnet_diagnostic.SYSLIB1054.severity = none

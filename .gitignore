@@ -1,0 +1,11 @@
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio and Rider local files
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+*.sln.iml
